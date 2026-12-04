@@ -18,7 +18,8 @@ button,[type=button],[type=submit]{cursor:pointer}
 h1,h2,h3{letter-spacing:-.025em;text-wrap:balance}
 h1{line-height:1.08}
 p{ text-wrap:pretty }
-button,.button,.btn,[class*=button],.cta{transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}\nbutton,.button,.btn{min-height:35px;padding:8px 11px}
+button,.button,.btn,[class*=button],.cta{transition:transform .18s ease,filter .18s ease,box-shadow .18s ease}
+button,.button,.btn{min-height:35px;padding:8px 11px}
 button:hover,.button:hover,.btn:hover,[class*=button]:hover,.cta:hover{filter:brightness(1.08)}
 button:active,.button:active,.btn:active{transform:translateY(1px)}
 input,textarea,select{max-width:100%;border-radius:11px}
