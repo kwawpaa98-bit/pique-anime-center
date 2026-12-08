@@ -156,3 +156,161 @@ button,.button,.btn,.cta,a.button{min-height:42px}
  .grid,.cards,.anime-grid,.movie-grid{grid-template-columns:1fr}
  .nf-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
 }
+
+
+/* PIQUE ANIMES — FULL-SITE PREMIUM PASS 2026-12
+   Shared visual system for Home, Anime, Movies, News, Community, Guide and Shopping Hub. */
+:root{
+  --pa-bg:#080a12;
+  --pa-surface:#111827;
+  --pa-surface-2:#172238;
+  --pa-border:rgba(232,207,151,.19);
+  --pa-gold:#f2cf8b;
+  --pa-rose:#ff557d;
+  --pa-ink:#f7f8fc;
+  --pa-muted:#b3bdcf;
+  --pa-radius:18px;
+  --pa-elevation:0 18px 48px rgba(0,0,0,.28);
+}
+html{scroll-padding-top:112px}
+body{color:var(--pa-ink);line-height:1.65}
+.site-nav,.nav{
+  min-height:68px;
+  padding:10px max(4%,calc((100% - 1360px)/2));
+  gap:14px;
+}
+.site-nav .brand,.nav .brand{font-size:clamp(15px,1.6vw,21px);letter-spacing:1px}
+.site-nav .nav-links,.nav .links{gap:7px}
+.site-nav .nav-links a,.nav .links a{
+  min-height:36px;padding:8px 12px;
+  border:1px solid rgba(255,255,255,.09);
+  background:rgba(255,255,255,.035);
+  font-size:11px;font-weight:750;
+}
+.site-nav .nav-links a.active,.nav .links a.active,
+.site-nav .nav-links a[aria-current=page],.nav .links a[aria-current=page]{
+  border-color:rgba(242,207,139,.48);
+  background:rgba(242,207,139,.12);
+}
+.page,.wrap,main,.container{max-width:1360px}
+.hero,.shop-hero,.community-hero,.feature-panel{
+  border:1px solid var(--pa-border);
+  border-radius:22px;
+  box-shadow:var(--pa-elevation);
+}
+.hero{background-color:#111827}
+.hero p,.shop-hero p,.community-hero p{color:#d0d6e2}
+.eyebrow{color:var(--pa-gold);letter-spacing:2.2px}
+.section{margin-block:clamp(34px,5vw,62px)}
+.section-head{gap:18px}
+.section-head h2,.nf-heading h2{letter-spacing:-.7px}
+.section-head p{max-width:460px;line-height:1.6}
+.home-quicklinks a,.pill,.chip,.store-tag{
+  border-color:rgba(242,207,139,.25);
+  background:rgba(255,255,255,.045);
+}
+.cards,.showcase-grid,.anime-grid,.movie-grid,.gentei-grid,.nf-grid,.mix-grid{
+  align-items:stretch;
+}
+.poster-card,.showcase-card,.anime-card,.movie-card,.gentei-card,.nf-card,
+.episode,.post-card,.guide-card,.home-feature-tile{
+  border:1px solid var(--pa-border);
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 10px 28px rgba(0,0,0,.17);
+}
+.poster-card:hover,.showcase-card:hover,.anime-card:hover,.movie-card:hover,
+.gentei-card:hover,.nf-card:hover,.episode:hover,.post-card:hover{
+  transform:translateY(-4px);
+  border-color:rgba(242,207,139,.55)!important;
+  box-shadow:0 18px 40px rgba(0,0,0,.3);
+}
+.poster-card img,.showcase-card img{transition:transform .35s ease}
+.poster-card:hover img,.showcase-card:hover img{transform:scale(1.035)}
+.card-info,.anime-info,.nf-info,.gentei-card-info,.showcase-meta{
+  background:linear-gradient(180deg,rgba(22,30,47,.98),rgba(13,18,30,.99));
+}
+.card-info h3,.anime-info h3,.nf-info h3,.gentei-card h3{color:#fff}
+.card-info p,.anime-info p,.nf-note,.gentei-note{color:var(--pa-muted)}
+.poster-wrap,.movie-poster{background-color:#182238}
+.nf-art,.gentei-card img,.mix-grid .gentei-card img,.mix-grid .nf-art img{
+  background:#f7f7f7;
+}
+.nf-art img,.mix-grid .nf-art img{object-fit:contain}
+.nf-section,.gentei-section,.mix-section{
+  border:1px solid var(--pa-border);
+  border-radius:22px;
+  box-shadow:var(--pa-elevation);
+}
+.nf-partner,.gentei-store-link,.nf-info a,.gentei-buy{
+  border-radius:10px;
+  box-shadow:0 7px 18px rgba(255,85,125,.17);
+}
+.search,.composer input,.composer textarea,.composer select{
+  min-height:46px;
+  border:1px solid rgba(232,207,151,.2)!important;
+  border-radius:12px!important;
+  background:rgba(8,12,22,.92)!important;
+}
+.filter,.tab,.refresh,.watch,.btn,.cta,.gentei-buy,.nf-info a{
+  min-height:42px;
+  border-radius:10px;
+  font-weight:800;
+}
+.filter,.tab{border:1px solid rgba(255,255,255,.12)}
+.filter.active,.tab.active{box-shadow:0 7px 18px rgba(255,85,125,.18)}
+.status,.footnote,.rules,.composer,.youtube,.panel{
+  border:1px solid var(--pa-border);
+  border-radius:16px;
+  background:rgba(17,24,39,.88);
+}
+footer{padding-block:30px;color:#aeb8ca}
+footer a{color:var(--pa-gold)}
+:focus-visible{outline:3px solid var(--pa-gold)!important;outline-offset:3px}
+@media(max-width:1050px){
+  .cards,.showcase-grid,.anime-grid,.movie-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  html{scroll-padding-top:126px}
+  .site-nav,.nav{
+    display:flex;align-items:center;flex-wrap:wrap;
+    padding:8px 3.5%;gap:7px;
+  }
+  .site-nav .brand,.nav .brand{min-height:36px}
+  .site-nav .nav-links,.nav .links{
+    order:2;flex:1 1 100%;width:100%;
+    overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;
+    padding:3px 0 5px;gap:6px;
+    scrollbar-width:none;
+  }
+  .site-nav .nav-links::-webkit-scrollbar,.nav .links::-webkit-scrollbar{display:none}
+  .site-nav .nav-links a,.nav .links a{flex:0 0 auto;min-height:34px;padding:7px 10px;font-size:10px}
+  .page{width:94%;padding-top:22px}
+  .wrap{width:94%;margin-top:24px}
+  .hero,.shop-hero,.community-hero{border-radius:17px}
+  .hero{min-height:350px;padding:30px 6%}
+  .hero p,.shop-hero p{font-size:14px;line-height:1.7}
+  .cards,.showcase-grid,.anime-grid,.movie-grid,.gentei-grid,.nf-grid,.mix-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));gap:11px;
+  }
+  .poster-card img,.showcase-card img{height:210px}
+  .poster-wrap,.movie-poster{height:215px}
+  .nf-section,.gentei-section,.mix-section{width:94%;padding:17px}
+  .nf-art{height:150px}
+  .nf-info,.gentei-card-info{padding:10px}
+  .nf-info h3,.gentei-card h3{min-height:0;font-size:12px}
+  .episode{padding:10px;gap:10px}
+  .poster{width:74px;min-width:74px;height:108px}
+}
+@media(max-width:390px){
+  .hero{min-height:320px;padding:24px 5%}
+  .hero h1{font-size:clamp(34px,10vw,43px)}
+  .cards,.showcase-grid,.anime-grid,.movie-grid{gap:9px}
+  .poster-card img,.showcase-card img{height:185px}
+  .poster-wrap,.movie-poster{height:190px}
+  .nf-art{height:125px}
+  .nf-info h3,.gentei-card h3{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+  .poster-card img,.showcase-card img{transition:none}
+}
